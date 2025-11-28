@@ -125,6 +125,15 @@ Support for custom datasets
 
 Deploy model in a cloud environment
 
+output has showned
+
+
+![YOLO Output](output/result.png)
+<p align="center">
+  <img src="output/result.png" width="500">
+</p>
+
+
 ⭐ Support
 
 If this project helped you, please consider giving it a star on GitHub! ⭐
